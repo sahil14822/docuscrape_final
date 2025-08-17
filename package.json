@@ -11,6 +11,8 @@
     "test-vercel": "node test-vercel.js",
     "test-text": "node test-text-generation.js",
     "deploy-clean": "powershell -ExecutionPolicy Bypass -File deploy-clean.ps1",
+    "deploy-simple": "deploy-simple.bat",
+    "deploy-manual": "echo 'Run these commands manually: rmdir /s /q node_modules && del package-lock.json && npm install && vercel --prod'",
     "build": "echo 'Build completed'",
     "vercel-build": "echo 'Vercel build completed'",
     "postinstall": "echo 'Dependencies updated. If you had puppeteer-extra packages, they have been removed for serverless compatibility.'"
